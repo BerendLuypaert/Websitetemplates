@@ -16,8 +16,8 @@ Ga daarna naar <http://localhost:8000>.
 
 1. Commit en push de bestanden naar de `main` branch.
 2. Open in GitHub **Settings → Pages**.
-3. Kies bij **Build and deployment** voor **GitHub Actions**.
-4. De workflow in `.github/workflows/pages.yml` publiceert de site automatisch.
+3. Kies bij **Build and deployment** voor **Deploy from a branch**.
+4. Kies branch `main` en map `/ (root)`, en klik op **Save**.
 
 Daarna vind je de site normaal op:
 
