@@ -1,0 +1,11 @@
+{
+  "name": "openstarter",
+  "version": "0.1.0",
+  "description": "Free, independent, open-source static websites for small businesses.",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "repository": {"type":"git","url":"https://github.com/BerendLuypaert/openstarter.git"},
+  "scripts": {"test":"node --test tests/*.test.mjs","build:packages":"npm run build --workspaces --if-present"},
+  "workspaces": ["packages/template-engine","packages/cli"]
+}

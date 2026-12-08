@@ -3,53 +3,31 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Een eenvoudige website-starter voor GitHub Pages." />
-    <title>Mijn website</title>
+    <meta name="description" content="OpenStarter — gratis open-source websites voor zelfstandigen en kleine ondernemingen." />
+    <meta property="og:title" content="OpenStarter — Build freely. Launch independently." />
+    <meta property="og:description" content="Kies een professionele template, pas ze lokaal aan en download je eigen website." />
+    <meta property="og:type" content="website" />
+    <title>OpenStarter — Build freely. Launch independently.</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <header class="site-header">
-      <a class="brand" href="#top">Mijn website</a>
-      <nav aria-label="Hoofdnavigatie">
-        <a href="#over">Over</a>
-        <a href="#contact">Contact</a>
+    <header class="topbar">
+      <a class="wordmark" href="#top" aria-label="OpenStarter home"><span class="mark">O</span> OpenStarter</a>
+      <nav class="main-nav" aria-label="Hoofdnavigatie">
+        <a href="#templates">Templates</a><a href="#how-it-works">Hoe het werkt</a><a href="docs/getting-started.md">Documentatie</a><a href="https://github.com/BerendLuypaert/openstarter">GitHub</a>
       </nav>
+      <div class="topbar-actions"><label class="language-picker"><span class="sr-only">Taal</span><select id="language-select"><option value="nl">NL</option><option value="en">EN</option><option value="fr">FR</option></select></label><a class="button button-small" href="#templates">Start gratis</a></div>
     </header>
 
     <main id="top">
-      <section class="hero">
-        <p class="eyebrow">Welkom</p>
-        <h1>Een goede basis voor jouw website.</h1>
-        <p class="intro">
-          Dit is een eenvoudige, snelle starter die meteen werkt op GitHub Pages.
-          Vervang deze tekst door jouw eigen verhaal.
-        </p>
-        <a class="button" href="#over">Meer weten</a>
-      </section>
-
-      <section class="content-section" id="over">
-        <p class="eyebrow">Over deze site</p>
-        <h2>Pas deze template aan zoals jij wilt.</h2>
-        <p>
-          Bewerk <code>index.html</code> voor de inhoud en <code>style.css</code>
-          voor de kleuren, lettertypes en layout. Je hebt geen framework of
-          database nodig.
-        </p>
-      </section>
-
-      <section class="content-section" id="contact">
-        <p class="eyebrow">Contact</p>
-        <h2>Laat van je horen.</h2>
-        <p>
-          Vervang dit door je e-mailadres, sociale media of een link naar een
-          contactformulier.
-        </p>
-        <a class="text-link" href="mailto:hoi@example.com">hoi@example.com →</a>
-      </section>
+      <section class="hero-section page-width"><div class="hero-copy"><p class="eyebrow" data-i18n="hero.eyebrow">OPEN SOURCE · VOOR ZELFSTANDIGEN</p><h1 data-i18n="hero.title">Build freely.<br /><em>Launch independently.</em></h1><p class="hero-text" data-i18n="hero.text">Professionele websites voor zelfstandigen en kleine ondernemingen. Gratis, lokaal bewerkbaar en zonder platform-lock-in.</p><div class="hero-actions"><a class="button" href="#templates" data-i18n="hero.cta">Kies een template <span>↗</span></a><a class="text-button" href="#how-it-works" data-i18n="hero.secondary">Ontdek de workflow</a></div><p class="hero-note"><span class="status-dot"></span><span data-i18n="hero.note">Geen account · Geen tracking · MIT-licentie</span></p></div><div class="hero-art" aria-label="Voorbeeld van de OpenStarter editor"><div class="editor-window"><div class="window-bar"><span></span><span></span><span></span><small>openstarter / preview</small></div><div class="window-body"><aside><b>OpenStarter</b><div class="side-line active"></div><div class="side-line"></div><div class="side-line"></div><div class="side-line short"></div></aside><div class="mock-site"><div class="mock-nav"><b>atelier noord</b><span>Werk · Over · Contact</span></div><div class="mock-hero"><small>ARCHITECTUUR & INTERIEUR</small><strong>Ruimtes die<br />blijven.</strong><i>↗</i></div><div class="mock-cards"><div></div><div></div><div></div></div></div></div></div><div class="floating-label label-one">20 templates <b>↗</b></div><div class="floating-label label-two">lokaal opgeslagen <b>✓</b></div></div></section>
+      <section class="trust-strip"><div class="page-width trust-inner"><span data-i18n="trust.open">Open source</span><span data-i18n="trust.local">Lokaal-first</span><span data-i18n="trust.static">Statische hosting</span><span data-i18n="trust.free">Gratis voor altijd</span><span data-i18n="trust.mit">MIT-licentie</span></div></section>
+      <section class="section page-width" id="templates"><div class="section-heading"><div><p class="eyebrow" data-i18n="templates.eyebrow">JOUW STARTPUNT</p><h2 data-i18n="templates.title">Een template die<br /><em>bij je werk past.</em></h2></div><p class="section-intro" data-i18n="templates.intro">Van kapper tot consultant: elke template heeft een eigen compositie, inhoud en sfeer. Kies een basis, pas ze aan en neem ze mee.</p></div><div class="template-toolbar"><label class="search-box"><span>⌕</span><input id="template-search" type="search" placeholder="Zoek op sector..." data-i18n-placeholder="templates.search" /></label><div class="filter-list" id="filter-list" role="group" aria-label="Filter templates"></div></div><div class="template-grid" id="template-grid"></div><p class="empty-state" id="empty-state" hidden>Geen templates gevonden. Probeer een andere zoekterm.</p></section>
+      <section class="editor-section" id="editor"><div class="page-width"><div class="section-heading editor-heading"><div><p class="eyebrow">OPENSTARTER EDITOR</p><h2>Jouw site,<br /><em>jouw regels.</em></h2></div><p class="section-intro">Pas de basis aan zonder account. Elke wijziging blijft in deze browser tot jij je project exporteert.</p></div><div class="editor-shell"><aside class="editor-panel"><div class="editor-panel-head"><div><span class="panel-kicker">PROJECT</span><h3 id="selected-template-name">Kies een template</h3></div><button class="icon-button" id="reset-project" title="Herstellen">↺</button></div><div class="editor-tabs"><button class="editor-tab active" data-tab="content">Inhoud</button><button class="editor-tab" data-tab="style">Stijl</button><button class="editor-tab" data-tab="project">Project</button></div><div class="editor-fields" id="editor-fields"></div><div class="editor-panel-actions"><button class="button button-full" id="download-project">Download website <span>↓</span></button><button class="outline-button button-full" id="save-project">Project opslaan</button><label class="outline-button button-full import-label">Project importeren<input id="import-project" type="file" accept="application/json" /></label></div></aside><div class="preview-panel"><div class="preview-toolbar"><div class="preview-device-buttons"><button class="device-button active" data-device="desktop">Desktop</button><button class="device-button" data-device="tablet">Tablet</button><button class="device-button" data-device="mobile">Mobiel</button></div><div class="preview-actions"><button class="icon-button" id="undo" title="Ongedaan maken" disabled>↶</button><button class="icon-button" id="redo" title="Opnieuw" disabled>↷</button><span class="save-state" id="save-state">Lokaal opgeslagen</span></div></div><div class="preview-stage" id="preview-stage"><div class="site-preview" id="site-preview"></div></div></div></div></div></section>
+      <section class="how-section page-width" id="how-it-works"><div class="section-heading"><div><p class="eyebrow">VAN IDEE NAAR ONLINE</p><h2>Vier stappen.<br /><em>Geen drempels.</em></h2></div></div><div class="steps-grid"><article><span>01</span><h3>Kies je basis</h3><p>Start met een sectorgerichte template die al de juiste structuur heeft.</p></article><article><span>02</span><h3>Maak ze eigen</h3><p>Vervang teksten, kleuren, diensten en contactgegevens in de editor.</p></article><article><span>03</span><h3>Download je site</h3><p>Exporteer een zelfstandige ZIP met HTML, CSS, JavaScript en SEO-bestanden.</p></article><article><span>04</span><h3>Publiceer vrij</h3><p>Gebruik GitHub Pages, Netlify, je eigen hosting of eender welke statische host.</p></article></div></section>
+      <section class="community-section"><div class="page-width community-card"><div><p class="eyebrow">OPEN VOOR BIJDRAGEN</p><h2>De beste tools<br />bouwen we <em>samen.</em></h2></div><div><p>OpenStarter is gemaakt om uitgebreid te worden. Voeg een template toe, verbeter een component, vertaal een scherm of help iemand met documentatie.</p><a class="text-button" href="CONTRIBUTING.md">Lees hoe je bijdraagt ↗</a></div></div></section>
     </main>
-
-    <footer class="site-footer">
-      <p>© 2026 Mijn website</p>
-    </footer>
+    <footer class="site-footer"><div class="page-width footer-grid"><div><a class="wordmark" href="#top"><span class="mark">O</span> OpenStarter</a><p>Build freely. Launch independently.</p></div><div><b>Project</b><a href="#templates">Templates</a><a href="#editor">Editor</a><a href="docs/architecture.md">Architectuur</a></div><div><b>Community</b><a href="CONTRIBUTING.md">Bijdragen</a><a href="ROADMAP.md">Roadmap</a><a href="CODE_OF_CONDUCT.md">Gedragscode</a></div><div><b>Licentie</b><p>OpenStarter is MIT-licensed. Vrij te gebruiken, aan te passen en te delen.</p></div></div><div class="page-width footer-bottom"><span>© 2026 OpenStarter</span><span>Made for independent work.</span></div></footer>
+    <script type="module" src="app.js"></script>
   </body>
 </html>

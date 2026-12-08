@@ -1,0 +1,9 @@
+{
+  "name": "@openstarter/cli",
+  "version": "0.1.0",
+  "description": "Generate a starter OpenStarter static website.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {"openstarter":"bin/openstarter.mjs"},
+  "dependencies": {"@openstarter/template-engine":"0.1.0"}
+}

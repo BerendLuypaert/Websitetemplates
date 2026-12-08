@@ -1,0 +1,10 @@
+{
+  "name": "@openstarter/template-engine",
+  "version": "0.1.0",
+  "description": "Small, framework-free data and rendering helpers for OpenStarter templates.",
+  "license": "MIT",
+  "type": "module",
+  "main": "index.js",
+  "exports": {".": "./index.js"},
+  "files": ["index.js", "README.md"]
+}
